@@ -1,0 +1,16 @@
+
+<div class="container">
+  @for (item of products; track item.id) 
+  {
+    <div class="card" style="width: 18rem">
+      <img src="{{ item.image }}" class="card-img-top" alt="..." />
+      <div class="card-body">
+        <h5 class="card-title">{{ item.title }}</h5>
+        <p>{{ item.price }}</p>
+        <a [routerLink]="['/singleview',item.id]" class="btn btn-primary">view product</a>
+      
+            
+      </div>
+    </div>
+  }
+</div>

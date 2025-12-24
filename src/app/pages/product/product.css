@@ -1,0 +1,60 @@
+/* Container grid layout */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+  gap: 24px;
+  padding: 30px;
+  justify-items: center;
+}
+
+/* Card styling */
+.card {
+  width: 100% !important;
+  max-width: 18rem;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Card image */
+.card-img-top {
+  height: 200px;
+  object-fit: contain;
+  padding: 15px;
+  background-color: #f9fafb;
+}
+
+/* Card body */
+.card-body {
+  text-align: center;
+  padding: 16px;
+}
+
+/* Card title */
+.card-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* Price */
+.card-body p {
+  font-size: 18px;
+  font-weight: bold;
+  color: #ff4d4d;
+  margin-bottom: 12px;
+}
+
+/* Button */
+.card .btn {
+  border-radius: 20px;
+  padding: 8px 18px;
+  font-size: 14px;
+}
